@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kelly-style Landing — আপনার কোম্পানি</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="antialiased text-gray-800 bg-gray-50">
+  <!-- NAV -->
+  <header class="bg-white shadow">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+      <a class="font-bold text-xl text-indigo-600" href="#">YourCompany</a>
+      <nav class="space-x-4 hidden md:flex">
+        <a href="#services" class="hover:text-indigo-600">Services</a>
+        <a href="#why" class="hover:text-indigo-600">Why Us</a>
+        <a href="#testimonials" class="hover:text-indigo-600">Testimonials</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+      <a href="#apply" class="bg-indigo-600 text-white px-4 py-2 rounded shadow-sm text-sm">Apply Now</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="container mx-auto px-6 py-16 flex flex-col-reverse md:flex-row items-center gap-8">
+    <div class="md:w-1/2">
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Find top talent or your next job — fast.</h1>
+      <p class="mt-4 text-gray-600">We connect employers with qualified candidates across multiple industries. Flexible staffing, temporary roles, permanent hires — all in one place.</p>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-3">
+        <a href="#apply" class="inline-block bg-indigo-600 text-white px-6 py-3 rounded-lg font-medium shadow">Apply Now</a>
+        <a href="#contact" class="inline-block border border-indigo-600 text-indigo-600 px-6 py-3 rounded-lg font-medium">Hire Talent</a>
+      </div>
+
+      <form class="mt-6 bg-white p-4 rounded-lg shadow-sm" action="#" onsubmit="event.preventDefault(); alert('Search simulated — replace with live jobs search.');">
+        <div class="flex gap-3">
+          <input type="text" placeholder="Search jobs, e.g. Accountant or Warehouse" class="flex-1 border rounded px-3 py-2" />
+          <select class="border rounded px-3 py-2">
+            <option>All locations</option>
+            <option>Dhaka</option>
+            <option>Chattogram</option>
+            <option>Remote</option>
+          </select>
+          <button class="bg-indigo-600 text-white px-4 py-2 rounded">Search</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="md:w-1/2 flex justify-center">
+      <div class="w-full max-w-md bg-gradient-to-tr from-indigo-50 to-white rounded-lg p-6 shadow-lg">
+        <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=8d5c8c7a2b1a1e6e6fb2b9ad5f5b9f8b" alt="team" class="rounded-md w-full h-56 object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="container mx-auto px-6 py-12">
+    <h2 class="text-2xl font-bold">Our Services</h2>
+    <p class="text-gray-600 mt-2">We provide tailored workforce solutions across sectors.</p>
+
+    <div class="mt-6 grid gap-6 grid-cols-1 md:grid-cols-3">
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="font-semibold">Temporary Staffing</h3>
+        <p class="mt-2 text-sm text-gray-600">Quickly scale teams for short projects or seasonal demand.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="font-semibold">Permanent Placement</h3>
+        <p class="mt-2 text-sm text-gray-600">Hire the right candidate for long-term success.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="font-semibold">Payroll & Compliance</h3>
+        <p class="mt-2 text-sm text-gray-600">We handle payroll and legal compliance so you don’t have to.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why" class="bg-indigo-50 py-12">
+    <div class="container mx-auto px-6">
+      <h2 class="text-2xl font-bold">Why choose us</h2>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold">Large Talent Pool</h4>
+          <p class="mt-2 text-sm text-gray-600">Access thousands of pre-screened candidates.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold">Fast Turnaround</h4>
+          <p class="mt-2 text-sm text-gray-600">Get candidates placed quickly to avoid downtime.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold">Dedicated Support</h4>
+          <p class="mt-2 text-sm text-gray-600">Account managers to help with hiring strategy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="container mx-auto px-6 py-12">
+    <h2 class="text-2xl font-bold">What clients say</h2>
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <blockquote class="bg-white p-6 rounded-lg shadow">
+        <p class="text-gray-700">"Fast, reliable, and they understood our needs."</p>
+        <footer class="mt-4 text-sm text-gray-500">— HR Manager, TechCorp</footer>
+      </blockquote>
+      <blockquote class="bg-white p-6 rounded-lg shadow">
+        <p class="text-gray-700">"Great candidate quality and smooth onboarding."</p>
+        <footer class="mt-4 text-sm text-gray-500">— Operations Lead, RetailCo</footer>
+      </blockquote>
+      <blockquote class="bg-white p-6 rounded-lg shadow">
+        <p class="text-gray-700">"Excellent service and follow-up."</p>
+        <footer class="mt-4 text-sm text-gray-500">— Founder, StartUpX</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- APPLY / CONTACT -->
+  <section id="contact" class="bg-white py-12">
+    <div class="container mx-auto px-6 md:flex md:gap-8">
+      <div class="md:w-1/2">
+        <h2 id="apply" class="text-2xl font-bold">Apply or Contact Us</h2>
+        <p class="text-gray-600 mt-2">Fill the form below to apply for a job or ask about hiring services.</p>
+
+        <!-- Replace action with your Formspree endpoint or backend URL -->
+        <form action="https://formspree.io/f/your-form-id" method="POST" class="mt-6 space-y-4">
+          <div>
+            <label class="block text-sm font-medium">Full name</label>
+            <input name="name" required class="mt-1 block w-full border rounded px-3 py-2" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Email</label>
+            <input type="email" name="email" required class="mt-1 block w-full border rounded px-3 py-2" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Message / Position interested</label>
+            <textarea name="message" rows="4" class="mt-1 block w-full border rounded px-3 py-2"></textarea>
+          </div>
+          <div>
+            <button type="submit" class="bg-indigo-600 text-white px-5 py-2 rounded">Send</button>
+          </div>
+        </form>
+
+      </div>
+
+      <aside class="md:w-1/2 mt-8 md:mt-0">
+        <div class="bg-indigo-50 p-6 rounded-lg">
+          <h3 class="font-semibold">Contact Info</h3>
+          <p class="mt-2 text-sm text-gray-600">Phone: +880-1XXXXXXXXX<br/>Email: hr@yourcompany.com</p>
+          <h4 class="mt-4 font-semibold">Office</h4>
+          <p class="text-sm text-gray-600">Dhaka, Bangladesh</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-800 text-gray-200 py-6">
+    <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+      <p>© <span id="year"></span> YourCompany. All rights reserved.</p>
+      <div class="mt-4 md:mt-0 space-x-4">
+        <a href="#" class="text-sm hover:text-white">Privacy</a>
+        <a href="#" class="text-sm hover:text-white">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
